@@ -7,3 +7,4 @@ db = client["mydb"]
 
 
 user_collection = db["users"]
+match_collection = db["matches"]

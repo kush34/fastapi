@@ -19,4 +19,4 @@ def connect_db():
         client.admin.command('ping')
         print("Pinged your deployment. You successfully connected to MongoDB!")
     except Exception as e:
-        print(e)
+        print(f"ERROR Database connection:{e}")
